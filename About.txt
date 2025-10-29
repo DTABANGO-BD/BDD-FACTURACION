@@ -1,0 +1,1 @@
+Esta bases de datos contiene todo un sistema de información capaz de almacenar las ventas de una tienda de servicios tecnologicos
